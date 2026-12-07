@@ -1,0 +1,12 @@
+{
+  "id": "darkharasho.paper-theme",
+  "name": "Paper theme",
+  "version": "1.0.0",
+  "author": "darkharasho",
+  "api": 2,
+  "summary": "Clean white with a red accent",
+  "windows": [],
+  "themes": [
+    "themes/paper.json"
+  ]
+}

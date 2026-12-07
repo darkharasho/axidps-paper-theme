@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "paper",
+  "label": "Paper",
+  "colours": {
+    "bg": "#ffffff",
+    "bar": "#f4f4f4",
+    "raise": "#f5f5f5",
+    "raise-hi": "#ebebeb",
+    "btn": "#eeeeee",
+    "btn-hi": "#e0e0e0",
+    "line": "#dddddd",
+    "line-hi": "#bbbbbb",
+    "text": "#161616",
+    "title": "#000000",
+    "dim": "#595959",
+    "faint": "#858585",
+    "accent": "#d0342c",
+    "accent-hi": "#a8241d",
+    "accent-line": "#f0b0ac",
+    "accent-soft": "rgba(208,52,44,0.1)",
+    "good": "#1f7a3a",
+    "bad": "#c0262d",
+    "tip": "#ffffff"
+  },
+  "font": "system",
+  "size": 12.5,
+  "corners": 2,
+  "controlCorners": 2,
+  "border": 1,
+  "rowHeight": 21,
+  "titleHeight": 30,
+  "titleBar": "flat",
+  "rows": "line",
+  "look": {
+    "opacity": 0.97,
+    "blur": 0
+  }
+}
